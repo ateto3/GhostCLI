@@ -1,0 +1,9 @@
+{
+    "name": "cors-analyzer",
+    "version": "1.0.0",
+    "author": "GhostCLI Core",
+    "description": "Detects overly permissive CORS headers like wildcard origins and credentials with wildcard.",
+    "license": "MIT",
+    "tags": ["cors", "headers", "detection"],
+    "main": "cors_analyzer.lua"
+}

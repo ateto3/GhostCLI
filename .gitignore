@@ -1,0 +1,107 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/ghostcli
+/ghostcli-*
+/main
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace file
+go.work
+
+# Logs
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Certificates & Secrets
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+/ca.crt
+/ca.key
+/.env
+/.env.*
+!/.env.example
+stripe_*.json
+payment_config.json
+api_keys.json
+*_secret.json
+*_credentials.json
+
+# Private / commercial sources (Community Edition public repo)
+/pro/
+/enterprise/
+/internal/pro/
+/internal/auth/
+/internal/license/
+/internal/cloudfuzz/
+/internal/fuzzer/cloud/
+/internal/api/
+/internal/plugin/affiliate.go
+/internal/plugin/payments.go
+/internal/plugin/reviews.go
+/internal/tui/views/cloudfuzz_view.go
+
+# Premium plugins (not part of Community Edition)
+/plugins/graphql_introspection/
+/plugins/idor_scanner/
+/plugins/sqli_advanced/
+/plugins/ssrf_detector/
+/plugins/xss_hunter/
+/plugins/xxe_analyzer/
+
+/ghostcli-landing/
+/press/
+/scripts/social_posts/
+/scripts/track_metrics/
+/docs/pro_features_review.md
+/docs/ROADMAP.md
+/docs/MARKETING.md
+/docs/LAUNCH_CHECKLIST.md
+/docs/DEPLOYMENT.md
+/docs/COMMUNITY.md
+/docs/blog_templates/
+/RELEASE_NOTES_v1.0.0.md
+
+# Temporary or session files
+session_data/
+*.ghost
+vendor/
+/tmp/ghostcli-chrome/
+test/acceptance/*.out
+
+# Build / release artifacts
+/dist/
+/coverage.txt
+/coverage.html
+
+# JavaScript / landing artifacts (if present)
+/node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+
+# GhostCLI specific
+ghostcli.log
+lint.log

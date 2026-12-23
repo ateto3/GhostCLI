@@ -1,0 +1,10 @@
+{
+    "name": "secret-finder",
+    "version": "1.0.0",
+    "author": "GhostCLI Core",
+    "description": "Scans responses for leaked secrets like AWS keys, GitHub tokens, Slack webhooks, and private keys.",
+    "license": "MIT",
+    
+    "tags": ["secrets", "detection", "leak"],
+    "main": "secret_finder.lua"
+}

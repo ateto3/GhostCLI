@@ -1,0 +1,37 @@
+project_name: ghostcli
+
+before:
+  hooks:
+    - go mod tidy
+
+builds:
+  - main: ./cmd/ghostcli
+    binary: ghostcli
+    ldflags:
+      - -s -w -X main.Version={{.Version}} -X main.CommitSHA={{.ShortCommit}} -X main.BuildDate={{.Date}}
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - format: tar.gz
+    name_template: "ghostcli_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+
+checksum:
+  name_template: "checksums.txt"
+
+release:
+  github:
+    owner: ghostcli
+    name: ghostcli
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - '^docs:'
+      - '^test:'

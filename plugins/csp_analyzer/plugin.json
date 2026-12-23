@@ -1,0 +1,9 @@
+{
+    "name": "csp-analyzer",
+    "version": "1.0.0",
+    "author": "GhostCLI Core",
+    "description": "Analyzes Content-Security-Policy headers and alerts on unsafe directives like 'unsafe-inline', 'unsafe-eval', and wildcards.",
+    "license": "MIT",
+    "tags": ["csp", "headers", "detection"],
+    "main": "csp_analyzer.lua"
+}

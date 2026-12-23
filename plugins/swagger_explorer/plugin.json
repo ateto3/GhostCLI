@@ -1,0 +1,10 @@
+{
+    "name": "swagger-explorer",
+    "version": "1.0.0",
+    "author": "GhostCLI Core",
+    "description": "Detects Swagger/OpenAPI documentation endpoints and alerts to explore them.",
+    "license": "MIT",
+    
+    "tags": ["swagger", "openapi", "discovery"],
+    "main": "swagger_explorer.lua"
+}

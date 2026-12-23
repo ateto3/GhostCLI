@@ -1,0 +1,10 @@
+{
+    "name": "jwt-analyzer",
+    "version": "1.0.0",
+    "author": "GhostCLI Core",
+    "description": "Decodes JWT tokens in Authorization headers and alerts on common misconfigurations like alg=none or weak algorithms.",
+    "license": "MIT",
+    
+    "tags": ["jwt", "auth", "detection"],
+    "main": "jwt_analyzer.lua"
+}
